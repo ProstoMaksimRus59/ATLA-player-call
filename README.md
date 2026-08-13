@@ -2,6 +2,7 @@
 
 для собрки
 
-pip install nuitka
-python -m nuitka --follow-imports qwen.py --onefile --windows-disable-console --enable-plugin=tk-inter
+>pip install nuitka
+
+>python -m nuitka --follow-imports qwen.py --onefile --windows-disable-console --enable-plugin=tk-inter
 
